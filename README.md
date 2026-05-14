@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Resume Builder
 
-## Getting Started
+Buat dan kelola CV profesional dengan template modern, AI-powered summary, dukungan dark mode, dan ekspor PDF — semuanya di browser.
 
-First, run the development server:
+## ✨ Fitur
+
+- **3 Template Modern** — Modern Aurora, Modern Graph, Modern Minimal
+- **AI Summary Generator** — Generate ringkasan profesional otomatis dari data yang kamu isi
+- **Drag-and-drop Editor** — Edit profil, pengalaman, pendidikan, dan skill dalam satu halaman
+- **Real-time Preview** — Lihat perubahan langsung saat mengetik
+- **Dark Mode** — Beralih terang/gelap dengan satu klik
+- **PDF Export** — Ekspor resume ke PDF siap cetak (jsPDF)
+- **Supabase Auth** — Login/register dengan email
+- **Cloud Save** — Simpan dan kelola banyak resume di cloud
+- **Neo-Brutalism UI** — Desain bold dengan border, bayangan, dan warna kontras tinggi
+
+## 🚀 Getting Started
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) — register akun langsung dari halaman utama.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Perintah
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Perintah | Deskripsi |
+|---|---|
+| `npm run dev` | Jalankan dev server (port 3000) |
+| `npm run build` | Build production |
+| `npm run lint` | Lint dengan ESLint flat config |
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+[Next.js](https://nextjs.org) · [Supabase](https://supabase.com) · [Tailwind CSS v4](https://tailwindcss.com) · [shadcn/ui](https://ui.shadcn.com) · [jsPDF](https://github.com/parallax/jsPDF) · [Framer Motion](https://motion.dev) · [React Hook Form](https://react-hook-form.com) · [Zod](https://zod.dev)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy ke [Vercel](https://vercel.com/new) — cukup setel environment variable `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
